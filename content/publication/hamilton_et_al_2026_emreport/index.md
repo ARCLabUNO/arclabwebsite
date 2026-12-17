@@ -3,7 +3,7 @@
 title = "Evaluation of electronic monitoring in Nebraska parole supervision"
   
 # Authors
-authors = ["admin", "tostlebe", "ursino", "gonzales", "hayes", "russelcoprich", "jordon", "Sarah Al Falatah", "kigerl"]
+authors = ["admin", "tostlebe", "ursino", "gonzales", "hayes", "russellcoprich", "jordon", "Sarah Al Falatah", "kigerl"]
   
 # Publication
 publication = "*Advancing Research in Corrections Lab*"
