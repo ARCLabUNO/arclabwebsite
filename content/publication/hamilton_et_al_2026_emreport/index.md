@@ -46,7 +46,7 @@ url_code = ""
   
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
-links = [{name = "Executive Research Brief", url="Hamilton et al. (2026) -- Electonic Monitoring in NE - Executive Research Brief.pdf", icon = "unlock-alt", icon_pack = "fas"}]
+links = [{name = "Technical Research Report", url="Hamilton et al. (2026) -- EM Technical Research Report.pdf", icon = "unlock-alt", icon_pack = "fas"}, {name = "Executive Research Brief", url="Hamilton et al. (2026) -- Electonic Monitoring in NE - Executive Research Brief.pdf", icon = "unlock-alt", icon_pack = "fas"}]
   
 # Featured image
 # To use, add an image named `featured.jpg/png` to your project's folder.
